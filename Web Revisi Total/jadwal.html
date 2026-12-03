@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Devi Nur Oktaviani">
+  <meta name="description" content="Pilih bentuk layanan dan usulkan jadwal konseling dengan Devi Nur Oktaviani.">
+  <meta name="theme-color" content="#1E4637">
+  <link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Jadwal dan Pendaftaran, Devi Nur Oktaviani</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js"); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("gerak");</script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#isi">Langsung ke isi</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Devi Nur Oktaviani</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Menu utama">
+        <a href="index.html">Beranda</a>
+        <a href="konseling.html">Konseling</a>
+        <a href="materi.html">Materi PSBK</a>
+        <a href="jadwal.html" aria-current="page">Jadwal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="isi" tabindex="-1">
+    <div class="wrap page-head">
+      <h1>Jadwal dan pendaftaran</h1>
+      <p class="lead soft">Pilih bentuk layanan dan usulkan waktumu. Konselor menghubungimu lewat WhatsApp untuk menyepakati jadwal.</p>
+    </div>
+
+    <noscript><p class="wrap">Formulir ini membutuhkan JavaScript. Kamu tetap bisa mendaftar dengan menulis email ke <a href="mailto:vianinoor@gmail.com">vianinoor@gmail.com</a>.</p></noscript>
+
+    <div class="wrap booking" id="isian">
+      <form id="form-daftar" novalidate>
+        <div class="jebakan" aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden"><label>Jangan diisi<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <p class="urgent">Kalau kamu sedang dalam bahaya, jangan menunggu jadwal. Hubungi <a href="tel:129">SAPA 129</a> atau darurat <a href="tel:112">112</a>.</p>
+
+        <fieldset class="block">
+          <legend>Bentuk layanan</legend>
+          <div class="pick forms" role="radiogroup" aria-label="Bentuk layanan" aria-describedby="galat-layanan">
+            <label><input type="radio" name="layanan" value="Konseling individu"><img src="assets/denah-individu.svg" width="240" height="240" alt=""><strong>Konseling individu</strong><span>Kamu dan konselor, berdua.</span></label>
+            <label><input type="radio" name="layanan" value="Konseling kelompok"><img src="assets/denah-konseling-kelompok.svg" width="240" height="240" alt=""><strong>Konseling kelompok</strong><span>Dua sampai delapan siswa.</span></label>
+          </div>
+          <p class="error" id="galat-layanan" role="alert"></p>
+          <div class="gap" id="anggota" hidden>
+            <div class="field">
+              <label for="jumlah">Jumlah anggota, termasuk kamu</label>
+              <select id="jumlah" name="jumlah">
+                <option>Belum punya kelompok</option><option>2 siswa</option><option>3 siswa</option><option>4 siswa</option><option>5 siswa</option><option>6 siswa</option><option>7 siswa</option><option>8 siswa</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="teman">Nama anggota lain (opsional)</label>
+              <input id="teman" name="teman" maxlength="200" autocomplete="off" placeholder="pisahkan dengan koma">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="block">
+          <legend>Waktu yang diusulkan</legend>
+          <p class="soft">Sepuluh hari kerja berikutnya. Jam dalam WIB.</p>
+          <div class="pick days" id="hari" role="radiogroup" aria-label="Tanggal" aria-describedby="galat-tanggal"></div>
+          <p class="error" id="galat-tanggal" role="alert"></p>
+          <div class="pick hours gap" id="jam" role="radiogroup" aria-label="Jam" aria-describedby="galat-jam"></div>
+          <p class="error" id="galat-jam" role="alert"></p>
+        </fieldset>
+
+        <fieldset class="block">
+          <legend>Tentang kamu</legend>
+          <div class="pair">
+            <div class="field"><label for="nama">Nama</label><input id="nama" name="nama" maxlength="80" autocomplete="name" aria-required="true" aria-describedby="galat-nama"><p class="error" id="galat-nama" role="alert"></p></div>
+            <div class="field"><label for="kelas">Kelas</label><input id="kelas" name="kelas" maxlength="20" autocomplete="off" aria-required="true" aria-describedby="galat-kelas" placeholder="contohnya 8B"><p class="error" id="galat-kelas" role="alert"></p></div>
+          </div>
+          <div class="field"><label for="wa">Nomor WhatsApp</label><input id="wa" name="wa" type="tel" inputmode="tel" maxlength="20" autocomplete="tel" aria-required="true" aria-describedby="galat-wa" placeholder="08xxxxxxxxxx"><p class="error" id="galat-wa" role="alert"></p></div>
+        </fieldset>
+
+        <fieldset class="block">
+          <legend>Yang ingin dibicarakan</legend>
+          <div class="pick chips" role="radiogroup" aria-label="Bidang" aria-describedby="galat-bidang">
+              <label><input type="radio" name="bidang" value="Pribadi">Pribadi</label>
+              <label><input type="radio" name="bidang" value="Sosial">Sosial</label>
+              <label><input type="radio" name="bidang" value="Belajar">Belajar</label>
+              <label><input type="radio" name="bidang" value="Karir">Karir</label>
+              <label><input type="radio" name="bidang" value="Belum yakin">Belum yakin</label>
+          </div>
+          <p class="error" id="galat-bidang" role="alert"></p>
+          <div class="field gap">
+            <label for="cerita">Cerita singkat</label>
+            <p class="hint">Tulis secukupnya. Sisanya bisa kamu sampaikan saat bertemu.</p>
+            <textarea id="cerita" name="cerita" maxlength="600" aria-required="true" aria-describedby="sisa galat-cerita"></textarea>
+            <p class="small soft" id="sisa">600 karakter tersisa.</p>
+            <p class="error" id="galat-cerita" role="alert"></p>
+          </div>
+          <div class="consent gap">
+            <label><input type="checkbox" name="setuju" aria-required="true" aria-describedby="galat-setuju"><span>Saya mendaftar secara sukarela dan memahami bahwa data formulir dikirim ke email konselor melalui layanan EmailJS. Saya tidak akan menuliskan informasi yang sangat sensitif. Cerita ditangani secara rahasia kecuali ada risiko yang membahayakan saya atau orang lain.</span></label>
+            <p class="error" id="galat-setuju" role="alert"></p>
+          </div>
+        </fieldset>
+
+        <p class="error" id="status-form" role="alert"></p>
+        <div class="actions"><button class="btn" type="submit">Kirim pendaftaran</button></div>
+        <p class="small soft gap">Pendaftaran dikirim melalui layanan EmailJS. Hindari menuliskan informasi yang sangat pribadi atau darurat di formulir ini.</p>
+      </form>
+
+      <aside class="card" aria-labelledby="kartu">
+        <h2 id="kartu">Janji kamu</h2>
+        <dl>
+          <div><dt>Layanan</dt><dd data-r="layanan" class="none">Belum dipilih</dd></div>
+          <div><dt>Tanggal</dt><dd data-r="tanggal" class="none">Belum dipilih</dd></div>
+          <div><dt>Jam</dt><dd data-r="jam" class="none">Belum dipilih</dd></div>
+          <div><dt>Bidang</dt><dd data-r="bidang" class="none">Belum dipilih</dd></div>
+        </dl>
+        <p class="small">Waktu ini masih usulan sampai konselor mengonfirmasinya.</p>
+      </aside>
+    </div>
+
+    <section class="wrap done" id="selesai" hidden aria-labelledby="j-selesai">
+      <h2 id="j-selesai" tabindex="-1">Pendaftaran berhasil dikirim</h2>
+      <p id="pesan-selesai">Pendaftaranmu sudah dikirim ke konselor. Jadwal masih menunggu konfirmasi.</p>
+      <div class="field gap">
+        <label for="isi-pendaftaran">Isi pendaftaran</label>
+        <textarea id="isi-pendaftaran" readonly></textarea>
+      </div>
+      <div class="actions">
+        <a class="btn" id="kirim-email" href="mailto:vianinoor@gmail.com">Buka email untuk mengirim</a>
+        <button class="btn quiet" id="salin-daftar" type="button">Salin isi pendaftaran</button>
+        <button class="btn quiet" id="ubah" type="button">Ubah isian</button>
+      </div>
+      <p class="small" id="status-salin" role="status"></p>
+      <p class="small soft">Jika pengiriman gagal, data isian tetap tersedia di halaman ini. Silakan coba lagi setelah memeriksa koneksi internet.</p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <section aria-labelledby="foot-bantuan">
+        <h2 id="foot-bantuan">Sedang tidak aman?</h2>
+        <p>Jangan menunggu jadwal konseling. Beri tahu orang dewasa terdekat yang kamu percaya, lalu hubungi salah satu nomor ini.</p>
+        <div class="lines">
+          <a href="tel:129">SAPA 129, telepon 129</a>
+          <a href="https://wa.me/628111129129">SAPA 129, WhatsApp 08111-129-129</a>
+          <a href="tel:112">Darurat, telepon 112</a>
+        </div>
+        <p class="small">SAPA 129 adalah layanan Kementerian PPPA untuk pengaduan kekerasan terhadap perempuan dan anak.</p>
+      </section>
+      <div>
+        <p class="who">Devi Nur Oktaviani</p>
+        <p>Mahasiswa Bimbingan dan Konseling<br>Universitas PGRI Semarang</p>
+        <p><a href="mailto:vianinoor@gmail.com">vianinoor@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

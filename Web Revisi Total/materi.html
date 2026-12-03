@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Devi Nur Oktaviani">
+  <meta name="description" content="Materi PSBK untuk bidang pribadi, sosial, belajar, dan karir: kalimat pembuka, jadwal mengulang, dan rujukan.">
+  <meta name="theme-color" content="#1E4637">
+  <link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Materi PSBK, Devi Nur Oktaviani</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js"); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("gerak");</script>
+  <script src="script.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#isi">Langsung ke isi</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Devi Nur Oktaviani</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Menu utama">
+        <a href="index.html">Beranda</a>
+        <a href="konseling.html">Konseling</a>
+        <a href="materi.html" aria-current="page">Materi PSBK</a>
+        <a href="jadwal.html">Jadwal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="isi" tabindex="-1">
+    <div class="wrap page-head">
+      <h1>Materi pribadi, sosial, belajar, dan karir</h1>
+      <p class="lead soft">Empat bidang ini berkaitan satu sama lain. Setiap bidang berisi penjelasan singkat dan satu latihan yang bisa kamu kerjakan sekarang.</p>
+    </div>
+
+    <div class="wrap psbk">
+      <nav class="side" aria-label="Bidang materi">
+        <a href="#pribadi">Pribadi</a>
+        <a href="#sosial">Sosial</a>
+        <a href="#belajar">Belajar</a>
+        <a href="#karir">Karir</a>
+      </nav>
+      <div>
+        <section class="area" id="pribadi" aria-labelledby="j-pribadi">
+          <h2 id="j-pribadi">Pribadi</h2>
+          <p class="voice">Aku gampang marah, tapi tidak tahu kenapa.</p>
+          <p>Bidang pribadi membantu siswa memahami dan menerima diri, mengarahkan diri, lalu mengambil keputusan secara bertanggung jawab agar berkembang optimal.</p>
+          <h3>Yang dipelajari</h3>
+          <ul class="plain">
+            <li>Mengenali kelebihan dan kelemahan diri</li>
+            <li>Mengembangkan kelebihan dan mengatasi kelemahan</li>
+            <li>Menyelaraskan pikiran, perasaan, dan kehendak</li>
+            <li>Mewujudkan potensi diri secara bertanggung jawab</li>
+          </ul>
+          <div class="exercise">
+            <h3>Kamus kecil perasaan</h3>
+            <p>Marah kadang menutupi perasaan lain. Cari kata yang lebih tepat, karena menamai perasaan membantu meredakan reaksinya.</p>
+            <dl class="words">
+              <div><dt>Marah</dt><dd>kesal, tersinggung, kecewa, merasa diperlakukan tidak adil</dd></div>
+              <div><dt>Sedih</dt><dd>kehilangan, kesepian, menyesal, putus asa</dd></div>
+              <div><dt>Takut</dt><dd>cemas, gugup, ragu, merasa terancam</dd></div>
+              <div><dt>Malu</dt><dd>minder, canggung, merasa bersalah</dd></div>
+              <div><dt>Senang</dt><dd>lega, bangga, bersyukur, bersemangat</dd></div>
+            </dl>
+          </div>
+          <a class="btn quiet next" href="jadwal.html?bidang=Pribadi">Daftar konseling bidang pribadi</a>
+        </section>
+        <section class="area" id="sosial" aria-labelledby="j-sosial">
+          <h2 id="j-sosial">Sosial</h2>
+          <p class="voice">Aku bertengkar dengan teman dan bingung cara memulainya lagi.</p>
+          <p>Bidang sosial membantu siswa memahami lingkungannya, terampil berinteraksi, mampu mengatasi masalah sosial, dan serasi dengan orang di sekitarnya.</p>
+          <h3>Yang dipelajari</h3>
+          <ul class="plain">
+            <li>Berempati dan menghargai orang lain</li>
+            <li>Memahami keragaman latar sosial dan budaya</li>
+            <li>Bekerja sama dengan bertanggung jawab</li>
+            <li>Mengatasi konflik dengan hasil yang baik bagi kedua pihak</li>
+          </ul>
+          <form class="exercise" id="pesan-aku" novalidate>
+            <h3>Susun pesan aku</h3>
+            <p>Pesan aku menyampaikan perasaanmu tanpa menyalahkan lawan bicara. Isi tiga bagian ini, lalu pakai kalimatnya. Yang kamu tulis tidak disimpan.</p>
+            <div class="field gap"><label for="rasa">Aku merasa</label><input id="rasa" name="rasa" maxlength="80" autocomplete="off" placeholder="perasaanmu, contohnya kecewa"></div>
+            <div class="field"><label for="saat">ketika</label><input id="saat" name="saat" maxlength="120" autocomplete="off" placeholder="kejadiannya, tanpa menuduh"></div>
+            <div class="field"><label for="butuh">Aku berharap</label><input id="butuh" name="butuh" maxlength="120" autocomplete="off" placeholder="hal yang kamu butuhkan"></div>
+            <div class="result">
+              <p id="hasil-pesan" aria-live="polite">Kalimatmu muncul di sini setelah ketiga kolom terisi.</p>
+              <button class="btn gap" id="salin-pesan" type="button" disabled>Salin kalimat</button>
+              <p class="small" id="status-pesan" role="status"></p>
+            </div>
+          </form>
+          <a class="btn quiet next" href="jadwal.html?bidang=Sosial">Daftar konseling bidang sosial</a>
+        </section>
+        <section class="area" id="belajar" aria-labelledby="j-belajar">
+          <h2 id="j-belajar">Belajar</h2>
+          <p class="voice">Nilaiku turun dan aku tidak tahu harus mulai dari mana.</p>
+          <p>Bidang belajar membantu siswa mengenali potensi belajarnya, membentuk kebiasaan belajar teratur, merencanakan pendidikan, dan siap menghadapi ujian.</p>
+          <h3>Dua kebiasaan yang didukung penelitian</h3>
+          <p>Yang pertama adalah mengingat tanpa melihat. Setelah membaca, tutup buku dan tulis yang kamu ingat. Cara ini lebih menguatkan ingatan jangka panjang daripada membaca ulang.</p>
+          <p>Yang kedua adalah memberi jarak. Belajar sebentar di beberapa hari berbeda lebih baik untuk ingatan daripada belajar lama dalam satu malam.</p>
+          <div class="exercise">
+            <h3>Jadwal mengulang</h3>
+            <p>Pilih tanggal kamu mempelajari materi. Jarak 1, 3, 7, dan 14 hari di bawah adalah contoh yang boleh kamu ubah.</p>
+            <div class="field gap"><label for="tanggal-belajar">Tanggal belajar</label><input id="tanggal-belajar" type="date"></div>
+            <p class="small gap" id="ulang-kosong">Pilih tanggal untuk melihat jadwalnya.</p>
+            <ol class="dates" id="jadwal-ulang" aria-live="polite"></ol>
+          </div>
+          <a class="btn quiet next" href="jadwal.html?bidang=Belajar">Daftar konseling bidang belajar</a>
+        </section>
+        <section class="area" id="karir" aria-labelledby="j-karir">
+          <h2 id="j-karir">Karir</h2>
+          <p class="voice">Aku belum tahu mau melanjutkan ke mana.</p>
+          <p>Bidang karir membantu siswa mengenal kemampuan dan minatnya, menjelajahi pilihan, lalu mengambil keputusan yang rasional dan realistis berdasarkan potensi diri dan kesempatan yang tersedia.</p>
+          <h3>Enam tipe minat menurut Holland</h3>
+          <p>Minat seseorang biasanya gabungan beberapa tipe. Baca semuanya, lalu catat yang paling menarik bagimu untuk dibahas dengan konselor.</p>
+          <dl class="riasec gap">
+            <div><dt>Realistik</dt><dd>Suka bekerja dengan alat, mesin, tanaman, atau hewan.</dd></div>
+            <div><dt>Investigatif</dt><dd>Suka mengamati, meneliti, dan memecahkan soal.</dd></div>
+            <div><dt>Artistik</dt><dd>Suka mencipta lewat gambar, musik, tulisan, atau gerak.</dd></div>
+            <div><dt>Sosial</dt><dd>Suka mengajar, merawat, dan membantu orang.</dd></div>
+            <div><dt>Enterprising</dt><dd>Suka memimpin, meyakinkan, dan memulai usaha.</dd></div>
+            <div><dt>Konvensional</dt><dd>Suka menata data, catatan, dan pekerjaan yang teratur.</dd></div>
+          </dl>
+          <div class="exercise">
+            <h3>Pertanyaan sebelum memilih</h3>
+            <ol class="steps">
+              <li><div>Pelajaran atau kegiatan apa yang membuatku lupa waktu?</div></li>
+              <li><div>Kemampuan apa yang sudah terlihat, dan apa yang masih perlu dilatih?</div></li>
+              <li><div>Sekolah, jurusan, atau pekerjaan mana yang memakai kemampuan itu?</div></li>
+              <li><div>Apa syarat masuknya, dan siapa yang bisa kutanya?</div></li>
+            </ol>
+          </div>
+          <a class="btn quiet next" href="jadwal.html?bidang=Karir">Daftar konseling bidang karir</a>
+        </section>
+      </div>
+    </div>
+
+    <section class="wrap sources" aria-labelledby="rujukan">
+      <h2 id="rujukan">Rujukan</h2>
+      <ul class="small soft">
+        <li>Permendikbud Nomor 111 Tahun 2014, lampiran, bagian bidang layanan. <a href="https://peraturan.go.id/files/bn1544-2014.pdf">Baca peraturannya</a></li>
+        <li>Lieberman, M. D., dkk. (2007). Putting feelings into words. Psychological Science, 18(5), 421-428.</li>
+        <li>Gordon, T. (1970). Parent Effectiveness Training. Sumber istilah pesan aku (I-message).</li>
+        <li>Roediger, H. L., dan Karpicke, J. D. (2006). Test-enhanced learning. Psychological Science, 17(3), 249-255.</li>
+        <li>Cepeda, N. J., dkk. (2006). Distributed practice in verbal recall tasks. Psychological Bulletin, 132(3), 354-380.</li>
+        <li>Holland, J. L. (1997). Making Vocational Choices, edisi ketiga.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <section aria-labelledby="foot-bantuan">
+        <h2 id="foot-bantuan">Sedang tidak aman?</h2>
+        <p>Jangan menunggu jadwal konseling. Beri tahu orang dewasa terdekat yang kamu percaya, lalu hubungi salah satu nomor ini.</p>
+        <div class="lines">
+          <a href="tel:129">SAPA 129, telepon 129</a>
+          <a href="https://wa.me/628111129129">SAPA 129, WhatsApp 08111-129-129</a>
+          <a href="tel:112">Darurat, telepon 112</a>
+        </div>
+        <p class="small">SAPA 129 adalah layanan Kementerian PPPA untuk pengaduan kekerasan terhadap perempuan dan anak.</p>
+      </section>
+      <div>
+        <p class="who">Devi Nur Oktaviani</p>
+        <p>Mahasiswa Bimbingan dan Konseling<br>Universitas PGRI Semarang</p>
+        <p><a href="mailto:vianinoor@gmail.com">vianinoor@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

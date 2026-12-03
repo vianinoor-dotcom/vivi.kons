@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Devi Nur Oktaviani">
+  <meta name="description" content="Bentuk layanan konseling dan bimbingan: individu, kelompok, dan klasikal, beserta cara kerja dan kerahasiaannya.">
+  <meta name="theme-color" content="#1E4637">
+  <link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Bentuk Layanan, Devi Nur Oktaviani</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js"); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("gerak");</script>
+  <script src="script.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#isi">Langsung ke isi</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Devi Nur Oktaviani</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Menu utama">
+        <a href="index.html">Beranda</a>
+        <a href="konseling.html" aria-current="page">Konseling</a>
+        <a href="materi.html">Materi PSBK</a>
+        <a href="jadwal.html">Jadwal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="isi" tabindex="-1">
+    <div class="wrap page-head">
+      <h1>Empat bentuk layanan</h1>
+      <p class="lead soft">Perbedaan utamanya adalah siapa yang hadir dan apakah isi pembicaraannya rahasia. Denah di bawah menunjukkan siapa saja yang duduk bersamamu.</p>
+    </div>
+
+    <section class="seats" aria-label="Daftar layanan">
+      <div class="wrap">
+        <ul class="legend" aria-label="Keterangan denah">
+            <li class="k"><i aria-hidden="true"></i>Konselor</li>
+            <li class="u"><i aria-hidden="true"></i>Kamu</li>
+            <li><i aria-hidden="true"></i>Siswa lain</li>
+          </ul>
+        <div class="seat-row">
+          <a href="#individu">
+            <img src="assets/denah-individu.svg" width="240" height="240" alt="Denah: konselor dan kamu duduk berhadapan.">
+            <strong>Konseling individu</strong>
+            <span>Kamu dan konselor, berdua.</span>
+          </a>
+          <a href="#konseling-kelompok">
+            <img src="assets/denah-konseling-kelompok.svg" width="240" height="240" alt="Denah: konselor, kamu, dan tujuh siswa lain duduk melingkar.">
+            <strong>Konseling kelompok</strong>
+            <span>Dua sampai delapan siswa dengan masalah serupa.</span>
+          </a>
+          <a href="#bimbingan-kelompok">
+            <img src="assets/denah-bimbingan-kelompok.svg" width="240" height="240" alt="Denah: konselor, kamu, dan sembilan siswa lain duduk melingkar.">
+            <strong>Bimbingan kelompok</strong>
+            <span>Dua sampai sepuluh siswa dengan topik umum.</span>
+          </a>
+          <a href="#klasikal">
+            <img src="assets/denah-klasikal.svg" width="240" height="240" alt="Denah: konselor di depan, kamu dan teman sekelas duduk berbaris menghadapnya.">
+            <strong>Bimbingan klasikal</strong>
+            <span>Satu kelas, dalam pertemuan tatap muka.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="g-konseling">
+      <div class="group-head">
+        <h2 id="g-konseling">Konseling</h2>
+        <p class="soft">Untuk menyelesaikan masalah. Isi pembicaraannya rahasia.</p>
+      </div>
+      <article class="service" id="individu" aria-labelledby="j-individu">
+        <div class="service-side">
+          <img src="assets/denah-individu.svg" width="240" height="240" alt="Denah: konselor dan kamu duduk berhadapan." loading="lazy">
+          <h3 class="svc-title" id="j-individu">Konseling individu</h3>
+          <p class="soft">Kamu dan konselor, berdua.</p>
+        </div>
+        <div class="service-text">
+          <p>Konseling individu membantu satu siswa yang sedang mengalami masalah atau kepedulian tertentu yang bersifat pribadi. Siswa bisa datang sendiri, membuat janji, atau diundang oleh konselor.</p>
+          <h4>Tujuan</h4>
+          <p>Siswa mengenali masalah dan penyebabnya, menemukan pilihan pemecahan, lalu mengambil keputusan yang bisa ia jalankan dengan tanggung jawab.</p>
+          <h4>Tahapan</h4>
+          <ol class="steps">
+            <li><div><b>Membangun hubungan</b>Konselor dan siswa saling mengenal, lalu menyepakati tujuan dan kerahasiaan.</div></li>
+            <li><div><b>Mengenali masalah</b>Siswa bercerita. Konselor mendengarkan dan membantu menemukan penyebabnya.</div></li>
+            <li><div><b>Memilih langkah</b>Siswa menimbang beberapa pilihan, lalu memutuskan sendiri langkah yang diambil.</div></li>
+            <li><div><b>Menutup dan memantau</b>Keduanya merangkum hasil, lalu memantau langkah itu sesuai kesepakatan.</div></li>
+          </ol>
+          <h4>Pilih layanan ini bila</h4>
+          <p class="voice">Aku ingin membicarakan hal yang belum siap didengar orang lain.</p>
+          <div class="actions"><a class="btn" href="jadwal.html?layanan=Konseling+individu">Daftar konseling individu</a></div>
+        </div>
+      </article>
+      <article class="service" id="konseling-kelompok" aria-labelledby="j-konseling-kelompok">
+        <div class="service-side">
+          <img src="assets/denah-konseling-kelompok.svg" width="240" height="240" alt="Denah: konselor, kamu, dan tujuh siswa lain duduk melingkar." loading="lazy">
+          <h3 class="svc-title" id="j-konseling-kelompok">Konseling kelompok</h3>
+          <p class="soft">Dua sampai delapan siswa dengan masalah yang relatif sama.</p>
+        </div>
+        <div class="service-text">
+          <p>Konseling kelompok diberikan kepada sejumlah siswa dalam suasana kelompok. Anggota memakai dinamika kelompok untuk saling belajar dari pengalaman, sehingga masing-masing dapat mengatasi masalahnya. Pembicaraan di dalamnya bersifat rahasia.</p>
+          <h4>Tujuan</h4>
+          <p>Setiap anggota terbantu menyelesaikan masalahnya, dengan dukungan konselor dan anggota lain.</p>
+          <h4>Tahapan</h4>
+          <ol class="steps">
+            <li><div><b>Tahap awal</b>Anggota saling mengenal, menyampaikan harapan, dan menyepakati aturan kelompok.</div></li>
+            <li><div><b>Tahap transisi</b>Konselor membantu anggota mengatasi rasa cemas dan ragu sebelum membahas masalah.</div></li>
+            <li><div><b>Tahap kerja</b>Kelompok membahas masalah tiap anggota dan melatih perilaku baru.</div></li>
+            <li><div><b>Tahap pengakhiran</b>Anggota menceritakan yang dipelajari dan merencanakan penerapannya.</div></li>
+          </ol>
+          <h4>Pilih layanan ini bila</h4>
+          <p class="voice">Aku ingin tahu bagaimana teman lain menghadapi masalah yang sama.</p>
+          <div class="actions"><a class="btn" href="jadwal.html?layanan=Konseling+kelompok">Daftar konseling kelompok</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="group-tint" aria-labelledby="g-bimbingan">
+      <div class="wrap">
+        <div class="group-head">
+          <h2 id="g-bimbingan">Bimbingan</h2>
+          <p>Untuk mencegah masalah dan mengembangkan kemampuan. Topiknya umum. Dua layanan ini tidak dibuka lewat formulir pendaftaran.</p>
+        </div>
+      <article class="service" id="bimbingan-kelompok" aria-labelledby="j-bimbingan-kelompok">
+        <div class="service-side">
+          <img src="assets/denah-bimbingan-kelompok.svg" width="240" height="240" alt="Denah: konselor, kamu, dan sembilan siswa lain duduk melingkar." loading="lazy">
+          <h3 class="svc-title" id="j-bimbingan-kelompok">Bimbingan kelompok</h3>
+          <p class="soft">Dua sampai sepuluh siswa.</p>
+        </div>
+        <div class="service-text">
+          <p>Bimbingan kelompok adalah bantuan melalui kelompok kecil untuk mencegah masalah, memelihara nilai, atau mengembangkan keterampilan hidup. Kegiatannya dirancang sesuai kebutuhan nyata anggota. Topiknya umum dan tidak rahasia.</p>
+          <h4>Contoh topik</h4>
+          <ul class="plain">
+            <li>Cara belajar dan kiat menghadapi ujian</li>
+            <li>Pergaulan dan persahabatan</li>
+            <li>Penanganan konflik</li>
+            <li>Mengelola stres</li>
+          </ul>
+          <h4>Tahapan</h4>
+          <ol class="steps">
+            <li><div><b>Pembukaan</b>Konselor menciptakan suasana hangat, lalu menjelaskan tujuan dan aturan.</div></li>
+            <li><div><b>Transisi</b>Kelompok meninjau kesepakatan dan bersiap masuk ke topik.</div></li>
+            <li><div><b>Inti</b>Anggota membahas topik dan saling membantu, dengan konselor sebagai pengatur interaksi.</div></li>
+            <li><div><b>Penutupan</b>Kelompok merangkum hasil, menyampaikan kesan, dan menentukan kegiatan lanjutan.</div></li>
+            <li><div><b>Tindak lanjut</b>Konselor memantau perubahan pada anggota setelah kegiatan selesai.</div></li>
+          </ol>
+        </div>
+      </article>
+      <article class="service" id="klasikal" aria-labelledby="j-klasikal">
+        <div class="service-side">
+          <img src="assets/denah-klasikal.svg" width="240" height="240" alt="Denah: konselor di depan, kamu dan teman sekelas duduk berbaris menghadapnya." loading="lazy">
+          <h3 class="svc-title" id="j-klasikal">Bimbingan klasikal</h3>
+          <p class="soft">Satu rombongan belajar di dalam kelas.</p>
+        </div>
+        <div class="service-text">
+          <p>Bimbingan klasikal diberikan kepada siswa dalam satu rombongan belajar, di kelas, secara tatap muka dengan konselor atau guru BK. Metodenya antara lain diskusi, bermain peran, dan ekspositori.</p>
+          <h4>Tujuan</h4>
+          <p>Siswa mencapai kemandirian dan berkembang utuh dalam bidang pribadi, sosial, belajar, dan karir. Sifatnya pengembangan, pencegahan, dan pemeliharaan.</p>
+          <h4>Tahapan</h4>
+          <ol class="steps">
+            <li><div><b>Persiapan</b>Konselor menyusun jadwal, memilih topik dari kebutuhan siswa, dan membuat rencana layanan.</div></li>
+            <li><div><b>Pelaksanaan</b>Konselor menjalankan layanan sesuai rencana dan mencatat hal yang perlu diperbaiki.</div></li>
+            <li><div><b>Evaluasi dan tindak lanjut</b>Konselor menilai proses dan hasil, lalu menentukan langkah berikutnya.</div></li>
+          </ol>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="wrap compare" aria-labelledby="banding">
+      <h2 id="banding">Perbandingan</h2>
+      <table>
+        <thead><tr><th scope="col">Layanan</th><th scope="col">Peserta</th><th scope="col">Isi pembicaraan</th><th scope="col">Arah</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Konseling individu</th><td data-l="Peserta">Satu siswa</td><td data-l="Isi pembicaraan">Masalah pribadi, rahasia</td><td data-l="Arah">Menyelesaikan masalah</td></tr>
+          <tr><th scope="row">Konseling kelompok</th><td data-l="Peserta">2 sampai 8 siswa</td><td data-l="Isi pembicaraan">Masalah anggota, rahasia</td><td data-l="Arah">Menyelesaikan masalah bersama</td></tr>
+          <tr><th scope="row">Bimbingan kelompok</th><td data-l="Peserta">2 sampai 10 siswa</td><td data-l="Isi pembicaraan">Topik umum, tidak rahasia</td><td data-l="Arah">Mencegah masalah, melatih keterampilan hidup</td></tr>
+          <tr><th scope="row">Bimbingan klasikal</th><td data-l="Peserta">Satu rombongan belajar</td><td data-l="Isi pembicaraan">Topik sesuai kebutuhan kelas</td><td data-l="Arah">Mengembangkan, mencegah, memelihara</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="wrap sources" aria-labelledby="rujukan">
+      <h2 id="rujukan">Rujukan</h2>
+      <ul class="small soft">
+        <li>Permendikbud Nomor 111 Tahun 2014 tentang Bimbingan dan Konseling pada Pendidikan Dasar dan Pendidikan Menengah, beserta lampirannya. <a href="https://peraturan.go.id/files/bn1544-2014.pdf">Baca peraturannya</a></li>
+        <li>Ditjen GTK Kemendikbud (2016). Panduan Operasional Penyelenggaraan Bimbingan dan Konseling Sekolah Dasar. <a href="https://eprints.uny.ac.id/54129/1/1.%20PANDUAN%20BK%20SD%202016,DITJEN%20GTK%20revisi%20final%2021%20Des%202016.pdf">Baca panduannya</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <section aria-labelledby="foot-bantuan">
+        <h2 id="foot-bantuan">Sedang tidak aman?</h2>
+        <p>Jangan menunggu jadwal konseling. Beri tahu orang dewasa terdekat yang kamu percaya, lalu hubungi salah satu nomor ini.</p>
+        <div class="lines">
+          <a href="tel:129">SAPA 129, telepon 129</a>
+          <a href="https://wa.me/628111129129">SAPA 129, WhatsApp 08111-129-129</a>
+          <a href="tel:112">Darurat, telepon 112</a>
+        </div>
+        <p class="small">SAPA 129 adalah layanan Kementerian PPPA untuk pengaduan kekerasan terhadap perempuan dan anak.</p>
+      </section>
+      <div>
+        <p class="who">Devi Nur Oktaviani</p>
+        <p>Mahasiswa Bimbingan dan Konseling<br>Universitas PGRI Semarang</p>
+        <p><a href="mailto:vianinoor@gmail.com">vianinoor@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

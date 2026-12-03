@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Devi Nur Oktaviani">
+  <meta name="description" content="Situs profil dan layanan konseling siswa oleh Devi Nur Oktaviani, mahasiswa Bimbingan dan Konseling Universitas PGRI Semarang.">
+  <meta name="theme-color" content="#1E4637">
+  <link rel="preload" href="assets/fonts/atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+  <title>Devi Nur Oktaviani, Konseling Siswa</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    document.documentElement.classList.add("js");
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("gerak");
+  </script>
+  <script src="script.js" defer></script>
+  <script src="motion.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#isi">Langsung ke isi</a>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="index.html">Devi Nur Oktaviani</a>
+      <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Menu utama">
+        <a href="index.html" aria-current="page">Beranda</a>
+        <a href="konseling.html">Konseling</a>
+        <a href="materi.html">Materi PSBK</a>
+        <a href="jadwal.html">Jadwal</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="isi" tabindex="-1">
+    <section class="hero" aria-labelledby="judul">
+      <div class="hero-text">
+        <h1 id="judul"><span>Devi</span> <span>Nur</span> <span>Oktaviani</span></h1>
+        <p class="role">Mahasiswa Bimbingan dan Konseling, Universitas PGRI Semarang</p>
+        <p class="lead">Saya membantu kamu memahami diri dan mengelola emosi, di ruang yang aman untuk bercerita tanpa takut dihakimi.</p>
+        <div class="actions">
+          <a class="btn" href="jadwal.html">Pilih jadwal konseling</a>
+          <a class="btn quiet" href="konseling.html">Baca bentuk layanan</a>
+        </div>
+      </div>
+      <figure class="hero-photo">
+        <div class="print"><img src="assets/devi-asli.jpg" width="624" height="720" fetchpriority="high" alt="Potret Devi Nur Oktaviani mengenakan jas biru tua dan kerudung putih."></div>
+      </figure>
+    </section>
+
+    <section class="wrap profile" aria-labelledby="profil">
+      <div>
+        <h2 id="profil">Profil konselor</h2>
+        <div class="body">
+          <p>Saya mahasiswa Bimbingan dan Konseling di Universitas Persatuan Guru Republik Indonesia Semarang. Saya berkomitmen membantu setiap orang memahami diri, mengelola emosi, dan menemukan keseimbangan hidupnya.</p>
+          <p>Saya berupaya menciptakan ruang aman bagi setiap klien untuk bercerita tanpa rasa takut dihakimi. Bidang keahlian saya adalah pribadi, sosial, belajar, dan karir.</p>
+        </div>
+      </div>
+      <dl class="facts">
+        <div><dt>Program studi</dt><dd>Bimbingan dan Konseling</dd></div>
+        <div><dt>Kampus</dt><dd>Universitas PGRI Semarang</dd></div>
+        <div><dt>Bidang layanan</dt><dd>Pribadi, sosial, belajar, karir</dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:vianinoor@gmail.com">vianinoor@gmail.com</a></dd></div>
+      </dl>
+    </section>
+
+    <section class="belief" aria-label="Keyakinan konselor">
+      <div class="wrap">
+        <blockquote><p>Saya percaya bahwa setiap individu memiliki kekuatan untuk pulih, dan tugas saya adalah menemani kamu untuk bercerita.</p></blockquote>
+      </div>
+    </section>
+
+    <section class="wrap voices" aria-labelledby="kalimat">
+      <h2 id="kalimat">Mulai dari satu kalimat</h2>
+      <p class="soft">Contoh kalimat pembuka. Pilih yang paling dekat dengan keadaanmu untuk membaca materinya.</p>
+      <div class="voice-list">
+        <a href="materi.html#pribadi"><span class="voice">Aku gampang marah, tapi tidak tahu kenapa.</span><span class="field">Pribadi</span></a>
+        <a href="materi.html#sosial"><span class="voice">Aku bertengkar dengan teman dan bingung cara memulainya lagi.</span><span class="field">Sosial</span></a>
+        <a href="materi.html#belajar"><span class="voice">Nilaiku turun dan aku tidak tahu harus mulai dari mana.</span><span class="field">Belajar</span></a>
+        <a href="materi.html#karir"><span class="voice">Aku belum tahu mau melanjutkan ke mana.</span><span class="field">Karir</span></a>
+      </div>
+    </section>
+
+    <section class="seats" aria-labelledby="duduk">
+      <div class="wrap">
+        <div class="seats-head">
+          <h2 id="duduk">Di mana kamu duduk</h2>
+          <ul class="legend" aria-label="Keterangan denah">
+            <li class="k"><i aria-hidden="true"></i>Konselor</li>
+            <li class="u"><i aria-hidden="true"></i>Kamu</li>
+            <li><i aria-hidden="true"></i>Siswa lain</li>
+          </ul>
+        </div>
+        <div class="seat-row">
+          <a href="konseling.html#individu">
+            <svg class="denah" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Denah: konselor dan kamu duduk berhadapan.">
+              <g transform="translate(72.0 102.0) rotate(108.0)"><g class="kursi k" style="--i:0"><circle r="24" fill="#1E4637" stroke="#1E4637" stroke-width="2"/><path d="M-25.4 15.9A30 30 0 0 0 25.4 15.9" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(168.0 138.0) rotate(-72.0)"><g class="kursi u" style="--i:2"><circle r="24" fill="#F2B632" stroke="#16201B" stroke-width="2"/><path d="M-25.4 15.9A30 30 0 0 0 25.4 15.9" fill="none" stroke="#16201B" stroke-width="2.5" stroke-linecap="round"/></g></g>
+            </svg>
+            <strong>Konseling individu</strong>
+            <span>Kamu dan konselor, berdua.</span>
+          </a>
+          <a href="konseling.html#konseling-kelompok">
+            <svg class="denah" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Denah: konselor, kamu, dan tujuh siswa lain duduk melingkar.">
+              <g transform="translate(120.0 40.0) rotate(180.0)"><g class="kursi k" style="--i:0"><circle r="11" fill="#1E4637" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(171.4 58.7) rotate(220.0)"><g class="kursi s" style="--i:1"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(198.8 106.1) rotate(260.0)"><g class="kursi s" style="--i:2"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(189.3 160.0) rotate(300.0)"><g class="kursi s" style="--i:3"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(147.4 195.2) rotate(340.0)"><g class="kursi u" style="--i:9"><circle r="11" fill="#F2B632" stroke="#16201B" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#16201B" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(92.6 195.2) rotate(380.0)"><g class="kursi s" style="--i:4"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(50.7 160.0) rotate(420.0)"><g class="kursi s" style="--i:5"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(41.2 106.1) rotate(460.0)"><g class="kursi s" style="--i:6"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(68.6 58.7) rotate(500.0)"><g class="kursi s" style="--i:7"><circle r="11" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+            </svg>
+            <strong>Konseling kelompok</strong>
+            <span>Dua sampai delapan siswa dengan masalah serupa.</span>
+          </a>
+          <a href="konseling.html#bimbingan-kelompok">
+            <svg class="denah" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Denah: konselor, kamu, dan sembilan siswa lain duduk melingkar.">
+              <g transform="translate(120.0 30.0) rotate(180.0)"><g class="kursi k" style="--i:0"><circle r="10" fill="#1E4637" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(168.7 44.3) rotate(212.7)"><g class="kursi s" style="--i:1"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(201.9 82.6) rotate(245.5)"><g class="kursi s" style="--i:2"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(209.1 132.8) rotate(278.2)"><g class="kursi s" style="--i:3"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(188.0 178.9) rotate(310.9)"><g class="kursi s" style="--i:4"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(145.4 206.4) rotate(343.6)"><g class="kursi s" style="--i:5"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(94.6 206.4) rotate(376.4)"><g class="kursi s" style="--i:6"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(52.0 178.9) rotate(409.1)"><g class="kursi u" style="--i:11"><circle r="10" fill="#F2B632" stroke="#16201B" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#16201B" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(30.9 132.8) rotate(441.8)"><g class="kursi s" style="--i:7"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(38.1 82.6) rotate(474.5)"><g class="kursi s" style="--i:8"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(71.3 44.3) rotate(507.3)"><g class="kursi s" style="--i:9"><circle r="10" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-13.6 8.5A16 16 0 0 0 13.6 8.5" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+            </svg>
+            <strong>Bimbingan kelompok</strong>
+            <span>Dua sampai sepuluh siswa dengan topik umum.</span>
+          </a>
+          <a href="konseling.html#klasikal">
+            <svg class="denah" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Denah: konselor di depan, kamu dan teman sekelas duduk berbaris menghadapnya.">
+              <g transform="translate(120.0 34.0) rotate(180.0)"><g class="kursi k" style="--i:0"><circle r="11" fill="#1E4637" stroke="#1E4637" stroke-width="2"/><path d="M-14.4 9.0A17 17 0 0 0 14.4 9.0" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(36.0 90.0) rotate(0.0)"><g class="kursi s" style="--i:1"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(78.0 90.0) rotate(0.0)"><g class="kursi s" style="--i:2"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(120.0 90.0) rotate(0.0)"><g class="kursi s" style="--i:3"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(162.0 90.0) rotate(0.0)"><g class="kursi s" style="--i:4"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(204.0 90.0) rotate(0.0)"><g class="kursi s" style="--i:5"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(36.0 130.0) rotate(0.0)"><g class="kursi s" style="--i:6"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(78.0 130.0) rotate(0.0)"><g class="kursi s" style="--i:7"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(120.0 130.0) rotate(0.0)"><g class="kursi s" style="--i:8"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(162.0 130.0) rotate(0.0)"><g class="kursi u" style="--i:21"><circle r="8" fill="#F2B632" stroke="#16201B" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#16201B" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(204.0 130.0) rotate(0.0)"><g class="kursi s" style="--i:9"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(36.0 170.0) rotate(0.0)"><g class="kursi s" style="--i:10"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(78.0 170.0) rotate(0.0)"><g class="kursi s" style="--i:11"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(120.0 170.0) rotate(0.0)"><g class="kursi s" style="--i:12"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(162.0 170.0) rotate(0.0)"><g class="kursi s" style="--i:13"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(204.0 170.0) rotate(0.0)"><g class="kursi s" style="--i:14"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(36.0 210.0) rotate(0.0)"><g class="kursi s" style="--i:15"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(78.0 210.0) rotate(0.0)"><g class="kursi s" style="--i:16"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(120.0 210.0) rotate(0.0)"><g class="kursi s" style="--i:17"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(162.0 210.0) rotate(0.0)"><g class="kursi s" style="--i:18"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+              <g transform="translate(204.0 210.0) rotate(0.0)"><g class="kursi s" style="--i:19"><circle r="8" fill="none" stroke="#1E4637" stroke-width="2"/><path d="M-11.9 7.4A14 14 0 0 0 11.9 7.4" fill="none" stroke="#1E4637" stroke-width="2.5" stroke-linecap="round"/></g></g>
+            </svg>
+            <strong>Bimbingan klasikal</strong>
+            <span>Satu kelas, dalam pertemuan tatap muka.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap trust" aria-labelledby="rahasia">
+      <h2 id="rahasia">Yang kamu ceritakan dijaga</h2>
+      <div>
+        <p>Asas kerahasiaan mewajibkan konselor merahasiakan data dan keterangan tentang siswa, sesuai kode etik bimbingan dan konseling.</p>
+        <p>Ada satu pengecualian. Konselor perlu melibatkan orang lain bila ada risiko yang membahayakan dirimu atau orang di sekitarmu.</p>
+        <p class="small soft">Asas kerahasiaan: Lampiran Permendikbud Nomor 111 Tahun 2014.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <section aria-labelledby="foot-bantuan">
+        <h2 id="foot-bantuan">Sedang tidak aman?</h2>
+        <p>Jangan menunggu jadwal konseling. Beri tahu orang dewasa terdekat yang kamu percaya, lalu hubungi salah satu nomor ini.</p>
+        <div class="lines">
+          <a href="tel:129">SAPA 129, telepon 129</a>
+          <a href="https://wa.me/628111129129">SAPA 129, WhatsApp 08111-129-129</a>
+          <a href="tel:112">Darurat, telepon 112</a>
+        </div>
+        <p class="small">SAPA 129 adalah layanan Kementerian PPPA untuk pengaduan kekerasan terhadap perempuan dan anak.</p>
+      </section>
+      <div>
+        <p class="who">Devi Nur Oktaviani</p>
+        <p>Mahasiswa Bimbingan dan Konseling<br>Universitas PGRI Semarang</p>
+        <p><a href="mailto:vianinoor@gmail.com">vianinoor@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
